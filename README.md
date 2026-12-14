@@ -40,4 +40,4 @@ claude mcp add --transport http mdn-local http://localhost:3002/
 - Install dependencies: `npm install`
 - Start the development server, MCP inspector, and tests: `npm run dev`
 
-Your browser should automatically open the MCP inspector, and the server will restart when you make changes.
+Your browser should automatically open the MCP inspector, and the server will restart when you make changes.•
