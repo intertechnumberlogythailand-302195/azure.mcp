@@ -29,7 +29,7 @@
     "@lit-labs/ssr": "^4.1.0",
     "@mdn/fred": "^2.13.0",
     "@modelcontextprotocol/sdk": "^1.32.2",
-    "@mozilla/glean": "^2.0.5",
+    "@mozilla/glean": "^5.0.10",
     "@sentry/node": "^11.23.0",
     "express": "^5.3.0",
     "turndown": "^7.2.5",
@@ -55,7 +55,7 @@
     "prettier": "^3.10.2",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.74.0",
-    "undici": "8.0.2",
+    "undici": "8.12.2",
     "zod": "^4.6.7"
   },
   "allowScripts": {
